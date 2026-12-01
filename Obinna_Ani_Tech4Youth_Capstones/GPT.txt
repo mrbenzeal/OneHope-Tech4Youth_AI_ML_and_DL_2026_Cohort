@@ -1,0 +1,102 @@
+A technical interviewer can open your code, point at any line, and ask:
+- What does this line do?
+- Why did you use it?
+- What would happen if you removed it?
+- Why did you choose this model instead of another one?
+- What happens to the data before it enters the model?
+- How do you know your model is performing well?
+- How does your web application actually work?
+--------------------------------------------------------------------------------------------------------------------------------
+For every project, we will break the code down into five levels:
+Level 1: Understand the code
+- What does every line, function, variable, symbol, and instruction mean?
+Level 2: Understand the purpose
+- Why did we write this code? What problem is it solving?
+Level 3: Understand machine learning
+- What is happening to the data? How does the algorithm learn? How does it make a prediction?
+Level 4: Understand the decisions
+- Why did we choose this approach? What alternatives exist? What are the disadvantages?
+Level 5: Defend your project
+- Explain the code, troubleshoot errors, answer interview questions, and make modifications independently.
+-----------------------------------------------------------------------------------------------------------------------------------
+Your 3-month internship preparation roadmap
+
+We will learn the projects in the order that builds your understanding rather than simply following the order of the files.
+
+Phase 1: Python and data preparation
+Project 1 · Customer Churn Prediction
+- Learn variables, imports, functions, Pandas, data types, missing values, train/test splitting, pipelines, and classification.
+Project 2 · House Price Prediction
+- Learn regression, feature relationships, scaling, predictions, MAE, and R².
+
+Phase 2: Advanced machine learning thinking
+Project 3 · Customer Segmentation
+- Learn unsupervised learning, distances, K-Means, cluster selection, PCA, and business interpretation.
+Project 4 · SMS Spam Detection
+- Learn NLP, text preprocessing, TF-IDF, Naive Bayes, Logistic Regression, precision, recall, and false positives.
+
+Phase 3: Internship preparation
+Weeks 9–12
+- Debugging exercises, code modifications, project demonstrations, GitHub polishing, interview simulations, and independent project rebuilding.
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+What has been completed and verified
+
+Requirement	                                       Status
+Four separate project codebases	                       Complete
+Jupyter notebooks	                               Created and validated
+Two model approaches per project	               Implemented
+Data preprocessing and evaluation	               Implemented
+Model-saving functionality	                       Smoke-tested
+Four Streamlit app files	                       Created
+Training on original datasets	                       Pending
+Public GitHub repositories and live app links	       Pending
+
+Important distinction: The training pipelines passed tests using temporary test data, but the original datasets could not be downloaded into this execution environment. Therefore, real evaluation scores and trained model files are not included. I have deliberately avoided inventing results.
+
+How to finish the required submission
+
+For each project, open its folder in VS Code or Jupyter, install its dependencies, and run:
+
+pip install -r requirements.txt
+python train.py
+streamlit run streamlit_app.py
+
+Training will obtain the required public dataset where internet access is available, evaluate the models, and save the model artifact. Each project's README explains the process, including manual dataset download alternatives.
+
+After training, publish the complete project to GitHub under mrbenzeal, deploy its streamlit_app.py on Streamlit Community Cloud, and test the live link. The capstone PDF specifically requires a public repository and a working .streamlit.app link for submission.
+
+These are four substantial starter-to-deployment implementations, not yet four finished, independently verified submissions. The actual-data training, measured results, and live deployment are the outstanding requirements.
+
+The project structure is also designed to give you material to discuss in internship interviews: preprocessing decisions, leakage prevention, model comparisons, evaluation metrics, limitations, and deployment choices.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
