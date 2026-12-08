@@ -26,7 +26,7 @@ python -m venv .venv
 # Windows PowerShell: .venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 python train.py
-streamlit run streamlit_app.py
+py -m streamlit run streamlit_app.py
 ```
 
 Open `analysis.ipynb` from this folder for a guided and executable record of exploration, training and analysis. Run `train.py` before deploying, then **commit the generated `artifacts/model.joblib`**, `artifacts/metrics.json`, and evidence charts. These are not fabricated or bundled without verified training.
